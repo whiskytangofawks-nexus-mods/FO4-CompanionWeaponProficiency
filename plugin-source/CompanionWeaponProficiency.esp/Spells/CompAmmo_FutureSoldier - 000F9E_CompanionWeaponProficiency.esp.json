@@ -18,7 +18,6 @@
       "Conditions": [
         {
           "MutagenObjectType": "ConditionFloat",
-          "Unknown1": "0xD04A99",
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
             "Function": "WornHasKeyword",
@@ -28,7 +27,6 @@
         },
         {
           "MutagenObjectType": "ConditionFloat",
-          "Unknown1": "0xD04A99",
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
             "Function": "WornHasKeyword",
@@ -38,7 +36,6 @@
         },
         {
           "MutagenObjectType": "ConditionFloat",
-          "Unknown1": "0xD04A99",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -55,7 +52,6 @@
       "Conditions": [
         {
           "MutagenObjectType": "ConditionFloat",
-          "Unknown1": "0xD04A99",
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
             "Function": "WornHasKeyword",
@@ -65,7 +61,6 @@
         },
         {
           "MutagenObjectType": "ConditionFloat",
-          "Unknown1": "0xD04A99",
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
             "Function": "WornHasKeyword",
@@ -75,7 +70,6 @@
         },
         {
           "MutagenObjectType": "ConditionFloat",
-          "Unknown1": "0xD04A99",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
